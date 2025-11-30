@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Module 1]">
+  <test thread-count="5" name="TC1_ValidateUser(failed)">
+    <classes>
+      <class name="module1.TC1_ValidateUser">
+        <methods>
+          <include name="testTC1_ValidateUser" invocation-numbers="0 2"/>
+          <include name="checkSuite"/>
+          <include name="checkTestCase"/>
+        </methods>
+      </class> <!-- module1.TC1_ValidateUser -->
+    </classes>
+  </test> <!-- TC1_ValidateUser(failed) -->
+</suite> <!-- Failed suite [Module 1] -->

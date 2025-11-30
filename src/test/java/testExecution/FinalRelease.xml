@@ -1,0 +1,7 @@
+<suite name="ProjectName-REL01-23112025">
+<suite-files>
+<suite-file path="./src/test/java/testExecution/Module1.xml"></suite-file>
+<suite-file path="./src/test/java/testExecution/Module2.xml"></suite-file>
+</suite-files>
+
+</suite>

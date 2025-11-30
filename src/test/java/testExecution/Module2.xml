@@ -1,0 +1,10 @@
+<suite name="Module 2">
+<test name="Module 2 - Test Cases">
+<classes>
+<class name="module2.TC3_SearchProducts"></class>
+<class name="module2.TC4_SelectManufacturer"></class>
+
+</classes>
+</test>
+
+</suite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Module 2]">
+  <test thread-count="5" name="Module 2 - Test Cases(failed)">
+    <classes>
+      <class name="module2.TC3_SearchProducts">
+        <methods>
+          <include name="testTC3_SearchProducts"/>
+          <include name="checkSuite"/>
+          <include name="checkTestCase"/>
+        </methods>
+      </class> <!-- module2.TC3_SearchProducts -->
+      <class name="module2.TC4_SelectManufacturer">
+        <methods>
+          <include name="checkTestCase"/>
+          <include name="checkSuite"/>
+          <include name="testTC4_SelectManufacturer"/>
+        </methods>
+      </class> <!-- module2.TC4_SelectManufacturer -->
+    </classes>
+  </test> <!-- Module 2 - Test Cases(failed) -->
+</suite> <!-- Failed suite [Module 2] -->

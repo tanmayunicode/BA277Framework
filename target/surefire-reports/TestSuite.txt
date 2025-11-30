@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 24.666 s <<< FAILURE! - in TestSuite
+testTC1_ValidateUser(module1.TC1_ValidateUser)  Time elapsed: 7.6 s  <<< FAILURE!
+java.lang.AssertionError: tanmay.shah1810@unicode.com-Invalid email address or password
+	at module1.TC1_ValidateUser.testTC1_ValidateUser(TC1_ValidateUser.java:41)
+
+testTC1_ValidateUser(module1.TC1_ValidateUser)  Time elapsed: 6.734 s  <<< FAILURE!
+java.lang.AssertionError: demo1@unicodetechnologies.in-Invalid email address or password
+	at module1.TC1_ValidateUser.testTC1_ValidateUser(TC1_ValidateUser.java:41)
+

@@ -1,0 +1,14 @@
+<suite name="Module 1">
+<test name="TC1_ValidateUser">
+<classes>
+<class name="module1.TC1_ValidateUser"></class>
+</classes>
+</test>
+
+<test name="TC2_ExtractNewProducts">
+<classes>
+<class name="module1.TC2_ExtractNewProducts"></class>
+
+</classes>
+</test>
+</suite>
